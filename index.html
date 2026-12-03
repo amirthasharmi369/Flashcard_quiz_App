@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Flashcard Quiz App</h1>
+        <p>Learn smarter, one card at a time!</p>
+    </header>
+
+    <main class="container">
+
+        <section class="dashboard">
+            <h2>Welcome to Flashcard Quiz</h2>
+            <p>Test your knowledge and improve your learning.</p>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <h3 id="totalCards">0</h3>
+                    <p>Total Cards</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="currentCard">0</h3>
+                    <p>Current Card</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="flashcard-section">
+
+            <div class="flashcard">
+                <p id="cardNumber">Card 0</p>
+
+                <h2 id="question">Your Question</h2>
+
+                <p id="answer" class="answer hidden">
+                    Your Answer
+                </p>
+
+                <button id="showAnswerBtn">
+                    Show Answer
+                </button>
+            </div>
+
+            <div class="navigation">
+                <button id="prevBtn">Previous</button>
+                <button id="nextBtn">Next</button>
+            </div>
+
+        </section>
+
+        <section class="manage-section">
+
+            <h2>Manage Flashcards</h2>
+
+            <input
+                type="text"
+                id="questionInput"
+                placeholder="Enter your question"
+            >
+
+            <textarea
+                id="answerInput"
+                placeholder="Enter your answer"
+            ></textarea>
+
+            <button id="saveBtn">Add Flashcard</button>
+
+            <div id="cardList"></div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
